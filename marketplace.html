@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy & Sell | FarmConnect</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+
+    <div class="container mx-auto px-4 py-12">
+        <!-- Hero Section -->
+        <div class="bg-green-700 rounded-xl text-white p-8 md:p-12 mb-12">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-3xl md:text-5xl font-bold mb-6">FarmConnect Marketplace</h1>
+                <p class="text-xl mb-8">Buy directly from farmers or sell your fresh produce with zero commission</p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#buy-section" class="btn btn-white">
+                        <i data-feather="shopping-bag"></i> Buy Produce
+                    </a>
+                    <a href="add-listing.html" class="btn btn-outline-white">
+                        <i data-feather="plus"></i> Sell Produce
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Buy Section -->
+        <section id="buy-section" class="mb-16">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-3xl font-bold text-gray-800">Fresh Produce Available</h2>
+                <div class="flex gap-2">
+                    <button class="btn btn-secondary active">All</button>
+                    <button class="btn btn-secondary">Vegetables</button>
+                    <button class="btn btn-secondary">Fruits</button>
+                    <button class="btn btn-secondary">Grains</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product Card 1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="relative">
+                        <img src="./images/tomato.jpeg" alt="Organic Tomatoes" class="w-full h-48 object-cover">
+                        <div class="absolute top-2 right-2 bg-white rounded-full p-2 shadow">
+                            <i data-feather="heart" class="w-4 h-4 text-gray-400 hover:text-red-500 cursor-pointer"></i>
+                        </div>
+                        <div class="absolute bottom-2 left-2">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs font-medium">In Stock</span>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">Organic Tomatoes</h3>
+                        <p class="text-gray-600 text-sm mb-3">From Rajesh Farms, Karnataka</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-lg font-bold text-green-700">₹120/kg</p>
+                                <p class="text-sm text-gray-500">Min. order: 5kg</p>
+                            </div>
+                            <button class="btn btn-primary btn-sm">
+                                <i data-feather="shopping-cart" class="w-4 h-4"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="relative">
+                        <img src="./images/wheat.jpeg" alt="Organic Wheat" class="w-full h-48 object-cover">
+                        <div class="absolute top-2 right-2 bg-white rounded-full p-2 shadow">
+                            <i data-feather="heart" class="w-4 h-4 text-gray-400 hover:text-red-500 cursor-pointer"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">Organic Wheat</h3>
+                        <p class="text-gray-600 text-sm mb-3">From Green Fields, Punjab</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-lg font-bold text-green-700">₹45/kg</p>
+                                <p class="text-sm text-gray-500">Min. order: 10kg</p>
+                            </div>
+                            <button class="btn btn-primary btn-sm">
+                                <i data-feather="shopping-cart" class="w-4 h-4"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="relative">
+                        <img src="./images/milk.jpeg" alt="Fresh Milk" class="w-full h-48 object-cover">
+                        <div class="absolute top-2 right-2 bg-white rounded-full p-2 shadow">
+                            <i data-feather="heart" class="w-4 h-4 text-gray-400 hover:text-red-500 cursor-pointer"></i>
+                        </div>
+                        <div class="absolute bottom-2 left-2">
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-xs font-medium">Limited Stock</span>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">Fresh Milk</h3>
+                        <p class="text-gray-600 text-sm mb-3">From Happy Cows Dairy, Haryana</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-lg font-bold text-green-700">₹60/liter</p>
+                                <p class="text-sm text-gray-500">Min. order: 5 liters</p>
+                            </div>
+                            <button class="btn btn-primary btn-sm">
+                                <i data-feather="shopping-cart" class="w-4 h-4"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="relative">
+                        <img src="./images/apple.jpeg" alt="Fresh Apples" class="w-full h-48 object-cover">
+                        <div class="absolute top-2 right-2 bg-white rounded-full p-2 shadow">
+                            <i data-feather="heart" class="w-4 h-4 text-gray-400 hover:text-red-500 cursor-pointer"></i>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">Fresh Apples</h3>
+                        <p class="text-gray-600 text-sm mb-3">From Himalayan Orchards, Himachal</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-lg font-bold text-green-700">₹150/kg</p>
+                                <p class="text-sm text-gray-500">Min. order: 3kg</p>
+                            </div>
+                            <button class="btn btn-primary btn-sm">
+                                <i data-feather="shopping-cart" class="w-4 h-4"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 flex justify-center">
+                <button class="btn btn-outline">
+                    <i data-feather="refresh-cw" class="w-4 h-4"></i> Load More
+                </button>
+            </div>
+        </section>
+
+        <!-- Sell Section -->
+        <section class="bg-gray-100 rounded-xl p-8 mb-12">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Sell Your Farm Produce</h2>
+                <p class="text-lg text-gray-600 mb-8">Join thousands of farmers who are selling directly to buyers with zero commission fees</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <div class="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center mb-4 mx-auto">
+                            <i data-feather="dollar-sign" class="w-6 h-6 text-green-600"></i>
+                        </div>
+                        <h3 class="font-bold mb-2">Better Prices</h3>
+                        <p class="text-sm text-gray-600">Earn more by selling directly to buyers without middlemen</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <div class="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center mb-4 mx-auto">
+                            <i data-feather="users" class="w-6 h-6 text-green-600"></i>
+                        </div>
+                        <h3 class="font-bold mb-2">Large Network</h3>
+                        <p class="text-sm text-gray-600">Access thousands of verified buyers across India</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <div class="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center mb-4 mx-auto">
+                            <i data-feather="truck" class="w-6 h-6 text-green-600"></i>
+                        </div>
+                        <h3 class="font-bold mb-2">Easy Logistics</h3>
+                        <p class="text-sm text-gray-600">Our partner network helps with pickup and delivery</p>
+                    </div>
+                </div>
+                <a href="add-listing.html" class="btn btn-primary inline-block">
+                    <i data-feather="plus"></i> List Your Products Now
+                </a>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">What Farmers Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/10" alt="Farmer" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Rajesh Kumar</h4>
+                            <p class="text-green-600 text-sm">Farmer, Punjab</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"FarmConnect helped me increase my income by 30% by connecting me directly with bulk buyers in nearby cities."</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/11" alt="Buyer" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Priya Sharma</h4>
+                            <p class="text-green-600 text-sm">Restaurant Owner, Delhi</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Getting fresh produce directly from farmers ensures quality and saves me 20% on my monthly vegetable budget."</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/12" alt="Farmer" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Amit Patel</h4>
+                            <p class="text-green-600 text-sm">Farmer, Maharashtra</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"The payment is instant and reliable. I no longer have to worry about buyers defaulting on payments."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="bg-green-700 rounded-xl text-white p-8 text-center">
+            <h2 class="text-2xl font-bold mb-4">Ready to Join Our Farming Community?</h2>
+            <p class="mb-6 max-w-2xl mx-auto">Whether you're looking to buy fresh produce or sell your harvest, FarmConnect makes it simple and profitable.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="register.html" class="btn btn-white">Create Free Account</a>
+                <a href="contact.html" class="btn btn-outline-white">Contact Support</a>
+            </div>
+        </section>
+    </div>
+
+    <custom-footer></custom-footer>
+
+    <script>
+        feather.replace();
+        
+        // Add to cart functionality
+        document.querySelectorAll('.btn-primary.btn-sm').forEach(button => {
+            button.addEventListener('click', function() {
+                const productCard = this.closest('.bg-white');
+                const productName = productCard.querySelector('h3').textContent;
+                showToast(`${productName} added to cart`, 'success');
+                
+                // In a real app, you would add the item to the cart here
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

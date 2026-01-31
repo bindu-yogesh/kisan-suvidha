@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmConnect | Digital Platform for Local Farmers</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-green-700 to-green-900 text-white py-32 px-4 overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <div class="absolute top-0 left-0 w-full h-full bg-[url('https://static.photos/agriculture/1200x630/1')] bg-cover bg-center"></div>
+        </div>
+        <div class="container mx-auto text-center relative z-10">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                <span class="inline-block bg-clip-text text-transparent bg-gradient-to-r from-green-300 to-white">Connecting Farmers</span>
+                <span class="block md:inline"> & Buyers</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto text-green-100">Digital marketplace for fresh local produce with real-time pricing and weather insights</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="login.html" class="btn btn-primary text-lg">
+                    <i data-feather="log-in" class="w-5 h-5"></i> Login
+                </a>
+                <a href="register.html" class="btn btn-outline text-white border-white hover:text-green-800 hover:bg-white text-lg">
+                    <i data-feather="user-plus" class="w-5 h-5"></i> Register
+                </a>
+</div>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-gray-50 to-transparent"></div>
+    </section>
+<!-- Features Section -->
+    <section class="py-16 px-4">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Our Key Features</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <div class="text-green-600 mb-4">
+                        <i data-feather="cloud" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Live Weather Updates</h3>
+                    <p class="text-gray-600">Get real-time weather forecasts tailored to your farm location to plan your harvest better.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <div class="text-green-600 mb-4">
+                        <i data-feather="dollar-sign" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Market Prices</h3>
+                    <p class="text-gray-600">Access up-to-date market prices for your produce across different local markets.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <div class="text-green-600 mb-4">
+                        <i data-feather="shopping-cart" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Direct Orders</h3>
+                    <p class="text-gray-600">Buyers can place orders directly with farmers, cutting out middlemen for better prices.</p>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <div class="text-green-600 mb-4">
+                        <i data-feather="message-square" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Expert Chat</h3>
+                    <p class="text-gray-600">Connect with agricultural experts for advice on crops, pests, and farming techniques.</p>
+                </div>
+                
+                <!-- Feature 5 -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <div class="text-green-600 mb-4">
+                        <i data-feather="map-pin" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Location Tracking</h3>
+                    <p class="text-gray-600">Track deliveries in real-time with our integrated location tracking system.</p>
+                </div>
+                
+                <!-- Feature 6 -->
+                <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <div class="text-green-600 mb-4">
+                        <i data-feather="thumbs-up" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Feedback System</h3>
+                    <p class="text-gray-600">Rate and review transactions to build trust within our farming community.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weather Widget -->
+    <section class="py-16 px-4 bg-gray-100">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Current Weather Conditions</h2>
+            <div class="max-w-2xl mx-auto bg-white rounded-xl shadow-md overflow-hidden">
+                <div class="p-6">
+                    <div id="weather-widget" class="flex flex-col items-center">
+                        <div class="text-5xl mb-4" id="weather-icon">☀️</div>
+                        <h3 class="text-2xl font-semibold mb-2" id="weather-temp">--°C</h3>
+                        <p class="text-gray-600 mb-4" id="weather-desc">Loading weather data...</p>
+                        <div class="flex gap-8 text-center">
+                            <div>
+                                <p class="text-gray-500">Humidity</p>
+                                <p class="font-semibold" id="weather-humidity">--%</p>
+                            </div>
+                            <div>
+                                <p class="text-gray-500">Wind</p>
+                                <p class="font-semibold" id="weather-wind">-- km/h</p>
+                            </div>
+                            <div>
+                                <p class="text-gray-500">Location</p>
+                                <p class="font-semibold" id="weather-location">--</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Market Prices Section -->
+    <section class="py-16 px-4">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Today's Market Prices</h2>
+            <div class="overflow-x-auto">
+                <table class="min-w-full bg-white rounded-lg overflow-hidden">
+                    <thead class="bg-green-700 text-white">
+                        <tr>
+                            <th class="py-3 px-4 text-left">Commodity</th>
+                            <th class="py-3 px-4 text-left">Market</th>
+                            <th class="py-3 px-4 text-right">Min Price (₹)</th>
+                            <th class="py-3 px-4 text-right">Max Price (₹)</th>
+                            <th class="py-3 px-4 text-right">Avg Price (₹)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="market-prices" class="divide-y divide-gray-200">
+                        <!-- Market prices will be loaded here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 px-4 bg-gray-100">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">What Our Users Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/1" alt="Farmer" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Rajesh Kumar</h4>
+                            <p class="text-green-600 text-sm">Farmer, Punjab</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"FarmConnect has doubled my income by connecting me directly with buyers. No more middlemen taking huge cuts!"</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/2" alt="Buyer" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Priya Sharma</h4>
+                            <p class="text-green-600 text-sm">Restaurant Owner, Delhi</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Getting fresh produce directly from farmers ensures quality and saves me 20% on my monthly vegetable budget."</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/3" alt="Expert" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Dr. Amit Patel</h4>
+                            <p class="text-green-600 text-sm">Agricultural Scientist</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"The expert chat feature allows me to help hundreds of farmers daily with their crop issues. Very rewarding!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 px-4 bg-green-700 text-white">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-6">Ready to Join Our Farming Community?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Sign up today and start benefiting from direct connections between farmers and buyers.</p>
+            <a href="register.html" class="inline-block bg-white text-green-800 hover:bg-green-100 px-8 py-3 rounded-lg font-semibold text-lg transition duration-300">Get Started Now</a>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script>
+        feather.replace();
+        
+        // Fetch weather data
+        async function fetchWeather() {
+            try {
+                // Using a free weather API with demo key
+                const response = await fetch('https://api.open-meteo.com/v1/forecast?latitude=19.07&longitude=72.87&current_weather=true');
+                const data = await response.json();
+                
+                document.getElementById('weather-temp').textContent = `${Math.round(data.current_weather.temperature)}°C`;
+                document.getElementById('weather-wind').textContent = `${data.current_weather.windspeed} km/h`;
+                document.getElementById('weather-location').textContent = 'Mumbai, India';
+                
+                // Set appropriate weather icon
+                const weatherIcon = document.getElementById('weather-icon');
+                const weatherCode = data.current_weather.weathercode;
+                
+                // Simplified weather code mapping
+                if (weatherCode >= 80) weatherIcon.textContent = '🌧️'; // Rain
+                else if (weatherCode >= 60) weatherIcon.textContent = '❄️'; // Snow
+                else if (weatherCode >= 40) weatherIcon.textContent = '☁️'; // Cloudy
+                else weatherIcon.textContent = '☀️'; // Clear
+} catch (error) {
+                console.error('Error fetching weather data:', error);
+            }
+        }
+        
+        // Simulate market prices (in a real app, this would come from an API)
+        function loadMarketPrices() {
+            const commodities = [
+                { name: 'Tomato', market: 'Mumbai APMC', min: 12, max: 18, avg: 15 },
+                { name: 'Onion', market: 'Delhi Azadpur', min: 20, max: 28, avg: 24 },
+                { name: 'Potato', market: 'Bangalore', min: 10, max: 15, avg: 12 },
+                { name: 'Brinjal', market: 'Hyderabad', min: 15, max: 22, avg: 18 },
+                { name: 'Cabbage', market: 'Chennai', min: 8, max: 12, avg: 10 }
+            ];
+            
+            const tableBody = document.getElementById('market-prices');
+            tableBody.innerHTML = '';
+            
+            commodities.forEach(item => {
+                const row = document.createElement('tr');
+                row.className = 'hover:bg-gray-50';
+                row.innerHTML = `
+                    <td class="py-3 px-4">${item.name}</td>
+                    <td class="py-3 px-4">${item.market}</td>
+                    <td class="py-3 px-4 text-right">${item.min}</td>
+                    <td class="py-3 px-4 text-right">${item.max}</td>
+                    <td class="py-3 px-4 text-right">${item.avg}</td>
+                `;
+                tableBody.appendChild(row);
+            });
+        }
+        
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', () => {
+            fetchWeather();
+            loadMarketPrices();
+        });
+    </script>
+</body>
+</html>

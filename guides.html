@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Growing Guides | FarmConnect</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+
+    <section class="py-16 px-4">
+        <div class="container mx-auto">
+            <h1 class="text-4xl font-bold text-center mb-12 text-gray-800">Growing Guides</h1>
+            
+            <div class="max-w-4xl mx-auto mb-12">
+                <div class="relative">
+                    <input type="text" placeholder="Search for crops, techniques, or seasons..." 
+                        class="w-full px-6 py-4 border border-gray-300 rounded-full focus:ring-2 focus:ring-green-500 focus:border-green-500 pl-14">
+                    <i data-feather="search" class="absolute left-5 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Guide 1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-green-100 p-3 rounded-lg mr-4">
+                                <i data-feather="sun" class="w-6 h-6 text-green-600"></i>
+                            </div>
+                            <h2 class="text-xl font-bold text-gray-800">Tomatoes</h2>
+                        </div>
+                        <p class="text-gray-600 mb-4">Complete guide to growing juicy, flavorful tomatoes in various climates and soil conditions.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Warm Season</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">90-120 Days</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Full Sun</span>
+                        </div>
+                        <a href="guide-detail.html" class="text-green-600 font-medium hover:underline">View Guide →</a>
+                    </div>
+                </div>
+
+                <!-- Guide 2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-green-100 p-3 rounded-lg mr-4">
+                                <i data-feather="droplet" class="w-6 h-6 text-green-600"></i>
+                            </div>
+                            <h2 class="text-xl font-bold text-gray-800">Rice</h2>
+                        </div>
+                        <p class="text-gray-600 mb-4">Traditional and modern techniques for successful rice cultivation in different water conditions.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Wet Season</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">120-150 Days</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Flooded</span>
+                        </div>
+                        <a href="guide-detail.html" class="text-green-600 font-medium hover:underline">View Guide →</a>
+                    </div>
+                </div>
+
+                <!-- Guide 3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-green-100 p-3 rounded-lg mr-4">
+                                <i data-feather="cloud" class="w-6 h-6 text-green-600"></i>
+                            </div>
+                            <h2 class="text-xl font-bold text-gray-800">Wheat</h2>
+                        </div>
+                        <p class="text-gray-600 mb-4">Essential knowledge for growing high-yield wheat crops with proper soil preparation.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Cool Season</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">110-130 Days</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Well-Drained</span>
+                        </div>
+                        <a href="guide-detail.html" class="text-green-600 font-medium hover:underline">View Guide →</a>
+                    </div>
+                </div>
+
+                <!-- Guide 4 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-green-100 p-3 rounded-lg mr-4">
+                                <i data-feather="zap" class="w-6 h-6 text-green-600"></i>
+                            </div>
+                            <h2 class="text-xl font-bold text-gray-800">Chili Peppers</h2>
+                        </div>
+                        <p class="text-gray-600 mb-4">Hot peppers growing guide covering varieties, heat levels, and harvesting techniques.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Hot Season</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">70-90 Days</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Full Sun</span>
+                        </div>
+                        <a href="guide-detail.html" class="text-green-600 font-medium hover:underline">View Guide →</a>
+                    </div>
+                </div>
+
+                <!-- Guide 5 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-green-100 p-3 rounded-lg mr-4">
+                                <i data-feather="moon" class="w-6 h-6 text-green-600"></i>
+                            </div>
+                            <h2 class="text-xl font-bold text-gray-800">Potatoes</h2>
+                        </div>
+                        <p class="text-gray-600 mb-4">Complete potato cultivation guide from seed selection to storage techniques.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Cool Season</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">90-120 Days</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Loamy Soil</span>
+                        </div>
+                        <a href="guide-detail.html" class="text-green-600 font-medium hover:underline">View Guide →</a>
+                    </div>
+                </div>
+
+                <!-- Guide 6 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-green-100 p-3 rounded-lg mr-4">
+                                <i data-feather="wind" class="w-6 h-6 text-green-600"></i>
+                            </div>
+                            <h2 class="text-xl font-bold text-gray-800">Cotton</h2>
+                        </div>
+                        <p class="text-gray-600 mb-4">Commercial cotton farming techniques for optimal yield and fiber quality.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Warm Season</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">150-180 Days</span>
+                            <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Well-Drained</span>
+                        </div>
+                        <a href="guide-detail.html" class="text-green-600 font-medium hover:underline">View Guide →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12">
+                <h2 class="text-2xl font-bold mb-6 text-gray-800">Can't find what you're looking for?</h2>
+                <div class="bg-white rounded-xl shadow-md p-6 text-center">
+                    <p class="text-gray-600 mb-4">Request a specific growing guide and our experts will create one for you.</p>
+                    <button class="bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-lg">
+                        Request a Guide
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script>
+        feather.replace();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | FarmConnect</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+
+    <section class="py-16 px-4">
+        <div class="container mx-auto max-w-4xl">
+            <h1 class="text-4xl font-bold text-center mb-12 text-gray-800">Frequently Asked Questions</h1>
+            
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-6 flex justify-between items-center">
+                        <h2 class="text-lg font-semibold text-gray-800">How do I register as a farmer on FarmConnect?</h2>
+                        <i data-feather="chevron-down" class="w-5 h-5 text-gray-500 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-600">To register as a farmer, click on the "Register" button at the top of any page and select "Farmer Account". You'll need to provide basic information about your farm, location, and the types of produce you grow. Our team will verify your details within 24 hours to activate your account.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-6 flex justify-between items-center">
+                        <h2 class="text-lg font-semibold text-gray-800">How are market prices determined on the platform?</h2>
+                        <i data-feather="chevron-down" class="w-5 h-5 text-gray-500 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-600">Our market prices are aggregated from multiple sources including government agricultural departments, wholesale markets, and real-time transactions on our platform. Prices are updated daily and reflect current supply and demand conditions in your region.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-6 flex justify-between items-center">
+                        <h2 class="text-lg font-semibold text-gray-800">What payment methods are available for buyers?</h2>
+                        <i data-feather="chevron-down" class="w-5 h-5 text-gray-500 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-600">We support multiple payment options including credit/debit cards, UPI, net banking, and our secure escrow service. For bulk orders, bank transfers are also available. All payments are processed securely through our payment gateway partners.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-6 flex justify-between items-center">
+                        <h2 class="text-lg font-semibold text-gray-800">How does the delivery system work?</h2>
+                        <i data-feather="chevron-down" class="w-5 h-5 text-gray-500 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-600">FarmConnect partners with reliable logistics providers to ensure fresh delivery of produce. Farmers can either arrange their own transportation or use our partnered logistics services. Buyers can track their orders in real-time through our platform.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-6 flex justify-between items-center">
+                        <h2 class="text-lg font-semibold text-gray-800">How do I contact an agricultural expert?</h2>
+                        <i data-feather="chevron-down" class="w-5 h-5 text-gray-500 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-600">You can browse our experts directory, view their profiles and availability, then initiate a chat session directly through the platform. Some experts offer free initial consultations while others may charge for their services.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 6 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-6 flex justify-between items-center">
+                        <h2 class="text-lg font-semibold text-gray-800">What's your return/refund policy?</h2>
+                        <i data-feather="chevron-down" class="w-5 h-5 text-gray-500 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        <p class="text-gray-600">If the produce doesn't match the quality described or arrives damaged, you can request a return within 24 hours of delivery. We mediate between buyers and farmers to resolve disputes fairly. Refunds are processed within 3-5 business days after resolution.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-white rounded-xl shadow-md p-8">
+                <h2 class="text-2xl font-bold text-center mb-6 text-gray-800">Still have questions?</h2>
+                <p class="text-gray-600 text-center mb-6">Our support team is ready to help you with any additional questions you might have.</p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="contact.html" class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-medium text-center transition duration-300">
+                        Contact Support
+                    </a>
+                    <a href="mailto:support@farmconnect.com" class="border border-green-600 text-green-600 hover:bg-green-50 px-6 py-3 rounded-lg font-medium text-center transition duration-300">
+                        Email Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+    <script>
+        feather.replace();
+    </script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agricultural Experts | FarmConnect</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+
+    <section class="py-16 px-4">
+        <div class="container mx-auto">
+            <h1 class="text-4xl font-bold text-center mb-12 text-gray-800">Agricultural Experts</h1>
+            
+            <div class="max-w-3xl mx-auto mb-8">
+                <div class="flex flex-col md:flex-row gap-4">
+                    <div class="w-full">
+                        <label for="expertise" class="block text-sm font-medium text-gray-700 mb-1">Expertise Area</label>
+                        <select id="expertise" class="w-full px-4 py-2 border border-gray-300 rounded-lg">
+                            <option value="all">All Specializations</option>
+                            <option value="crops">Crop Management</option>
+                            <option value="pests">Pest Control</option>
+                            <option value="soil">Soil Science</option>
+                            <option value="irrigation">Irrigation</option>
+                        </select>
+                    </div>
+                    <div class="w-full">
+                        <label for="language" class="block text-sm font-medium text-gray-700 mb-1">Language</label>
+                        <select id="language" class="w-full px-4 py-2 border border-gray-300 rounded-lg">
+                            <option value="all">All Languages</option>
+                            <option value="hindi">Hindi</option>
+                            <option value="english">English</option>
+                            <option value="tamil">Tamil</option>
+                            <option value="telugu">Telugu</option>
+                        </select>
+                    </div>
+                    <button id="search-experts" class="btn btn-primary md:mt-6">
+                        <i data-feather="search" class="w-5 h-5"></i> Search
+                    </button>
+</div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="experts-list">
+                <!-- Expert cards will be loaded here -->
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/4" alt="Expert" class="w-16 h-16 rounded-full mr-4">
+                        <div>
+                            <h3 class="text-xl font-semibold">Dr. Rajesh Verma</h3>
+                            <p class="text-green-600">Crop Scientist</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Specializing in high-yield crop varieties and sustainable farming practices.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Wheat</span>
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Rice</span>
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Sustainable</span>
+                    </div>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg">
+                        Chat Now
+                    </button>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/5" alt="Expert" class="w-16 h-16 rounded-full mr-4">
+                        <div>
+                            <h3 class="text-xl font-semibold">Priya Iyer</h3>
+                            <p class="text-green-600">Pest Control Expert</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Specializing in organic pest control methods and integrated pest management.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Pest</span>
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Organic</span>
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">IPM</span>
+                    </div>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg">
+                        Chat Now
+                    </button>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/6" alt="Expert" class="w-16 h-16 rounded-full mr-4">
+                        <div>
+                            <h3 class="text-xl font-semibold">Dr. Amit Patel</h3>
+                            <p class="text-green-600">Soil Scientist</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Specializing in soil health, nutrient management, and organic farming.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Soil</span>
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Fertilizer</span>
+                        <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">Organic</span>
+                    </div>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg">
+                        Chat Now
+                    </button>
+                </div>
+            </div>
+
+            <div class="mt-12">
+                <h2 class="text-2xl font-bold mb-6 text-gray-800">Schedule a Consultation</h2>
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <p class="text-gray-600 mb-4">Need more personalized advice? Schedule a one-on-one video consultation with our experts.</p>
+                    <button class="bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-lg">
+                        Browse Available Slots
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script>
+        feather.replace();
+        
+        document.getElementById('search-experts').addEventListener('click', () => {
+            const expertise = document.getElementById('expertise').value;
+            const language = document.getElementById('language').value;
+            
+            // In a real app, you would filter experts based on the selected criteria
+            showToast('Showing experts matching your criteria', 'success');
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
